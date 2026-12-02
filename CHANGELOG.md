@@ -2,6 +2,9 @@
 
 ## Development
 
+- [PHX-681](https://jira.skatelescope.org/browse/PHX-681)
+    - [Changed] Updated Docker base images to version 1.1.6.
+
 ## 0.21.0
 
 - [PHX-636]
