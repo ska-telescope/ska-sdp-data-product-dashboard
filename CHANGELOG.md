@@ -1,9 +1,10 @@
 # Changelog
 
-## Development
+## Unreleased
 
 - [PHX-681](https://jira.skatelescope.org/browse/PHX-681)
-    - [Changed] Updated Docker base images to version 1.1.6.
+  - [Changed] Updated Docker base images to version 1.1.6.
+  - [Changed] Updated Javascript dependencies to the latest compatible versions.
 
 ## 0.21.0
 

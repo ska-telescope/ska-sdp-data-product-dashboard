@@ -94,6 +94,22 @@ context('Select and download data product', () => {
     });
   }
 
+  it('keeps the header title and actions aligned across the screen', () => {
+    setUpForTests();
+    cy.viewport(1280, 720);
+    cy.visit(LOCAL_HOST);
+    cy.findByTestId('skaHeader').should('be.visible').then(($header) => {
+      const title = $header.find('[data-testid="headerTitleId"]')[0].getBoundingClientRect();
+      const login = $header.find('button').filter((_, button) =>
+        button.textContent.includes('SIGN IN')
+      )[0].getBoundingClientRect();
+      const header = $header[0].getBoundingClientRect();
+
+      expect(login.left).to.be.greaterThan(header.left + header.width / 2);
+      expect(login.top).to.be.lessThan(title.bottom);
+      expect(login.bottom).to.be.greaterThan(title.top);
+    });
+  });
 
   describe('data product service is unavailable', () => {
     beforeEach(() => {
