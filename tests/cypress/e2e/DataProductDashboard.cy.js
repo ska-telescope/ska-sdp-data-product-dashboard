@@ -12,7 +12,6 @@ const API_URL = "http://localhost:8001";
 context('Select and download data product', () => {
 
   function setUpForTests() {
-    Cypress.env('REACT_APP_USE_LOCAL_DATA', false);
     cy.intercept('GET', `${API_URL}/status`, ExampleDataProductStatus);
     cy.intercept('GET', `${API_URL}/en/humanreadable`, ExampleHumanReadable);
     const STRING_OPERATORS = [

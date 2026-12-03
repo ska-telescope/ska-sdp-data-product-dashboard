@@ -27,5 +27,5 @@ type EnvType = {
 export const env: EnvType = {
   ...window.env,
 
-  ...((window as any).Cypress?.env?.() ?? {})
+  ...((window as any).Cypress?.expose?.() ?? {})
 };

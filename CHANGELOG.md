@@ -5,6 +5,7 @@
 - [PHX-681](https://jira.skatelescope.org/browse/PHX-681)
   - [Changed] Updated Docker base images to version 1.1.6.
   - [Changed] Updated Javascript dependencies to the latest compatible versions.
+  - [Fixed] Cypress e2e tests now use `expose` instead of the `Cypress.env()` API removed in Cypress 16.
 
 ## 0.21.0
 
