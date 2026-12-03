@@ -1,6 +1,6 @@
 {
   "name": "ska-dataproduct-dashboard",
-  "version": "0.13.0",
+  "version": "0.21.1",
   "private": true,
   "type": "module",
   "repository": "git@gitlab.com:ska-telescope/ska-dataproduct-dashboard.git",

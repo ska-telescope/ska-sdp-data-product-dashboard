@@ -12,10 +12,6 @@ Please see the latest project documentation on RTD: https://developer.skao.int/p
 
 Contributions are welcome, please see the SKAO developer portal for guidance. https://developer.skao.int/en/latest/
 
-The TypeScript 7 compiler is installed alongside the TypeScript 6 compatibility API required by
-typescript-eslint. ESLint and its Cypress plugin remain on compatible versions until the other
-lint plugins support ESLint 10.
-
 ## Project status
 
 In development.
