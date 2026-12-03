@@ -11,6 +11,7 @@ const API_URL = "http://localhost:8001";
 
 context('Select and download data product', () => {
 
+  // The API is stubbed with cy.intercept; the app runs its real fetch code against these responses.
   function setUpForTests() {
     cy.intercept('GET', `${API_URL}/status`, ExampleDataProductStatus);
     cy.intercept('GET', `${API_URL}/en/humanreadable`, ExampleHumanReadable);

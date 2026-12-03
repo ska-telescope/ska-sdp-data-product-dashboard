@@ -5,7 +5,6 @@ module.exports = defineConfig({
   viewportHeight: 900,
   video: true,
   expose: {
-    REACT_APP_USE_LOCAL_DATA: false,
     REACT_APP_API_REFRESH_RATE: 30000,
   },
   e2e: {

@@ -6,6 +6,7 @@
   - [Changed] Updated Docker base images to version 1.1.6.
   - [Changed] Updated Javascript dependencies to the latest compatible versions.
   - [Fixed] Cypress e2e tests now use `expose` instead of the `Cypress.env()` API removed in Cypress 16.
+  - [Removed] Unused `REACT_APP_USE_LOCAL_DATA` override from the Cypress config, as the e2e tests stub the API with `cy.intercept`.
 
 ## 0.21.0
 
